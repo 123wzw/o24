@@ -1,0 +1,22 @@
+{
+  "name": "@hft/matching-engine",
+  "version": "1.0.0",
+  "description": "High-performance in-memory matching engine",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "test": "jest",
+    "benchmark": "ts-node src/benchmark.ts"
+  },
+  "dependencies": {
+    "@hft/types": "file:../shared",
+    "eventemitter3": "^5.0.1",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "@types/uuid": "^9.0.7",
+    "ts-node": "^10.9.2"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "@hft/blockchain",
+  "version": "1.0.0",
+  "description": "Blockchain ledger and smart contracts for HFT system",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "test": "jest"
+  },
+  "dependencies": {
+    "@hft/types": "file:../shared",
+    "eventemitter3": "^5.0.1"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2"
+  }
+}

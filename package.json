@@ -1,0 +1,35 @@
+{
+  "name": "hft-blockchain-system",
+  "version": "1.0.0",
+  "description": "High-Frequency Trading Blockchain Financial System",
+  "private": true,
+  "workspaces": [
+    "backend/*",
+    "frontend/*"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:matching": "cd backend/matching-engine && npm run dev",
+    "dev:blockchain": "cd backend/blockchain && npm run dev",
+    "dev:surveillance": "cd backend/surveillance && npm run dev",
+    "dev:compliance": "cd backend/compliance && npm run dev",
+    "dev:frontend": "cd frontend/dashboard && npm run dev",
+    "build": "npm run build:backend && npm run build:frontend",
+    "test": "jest"
+  },
+  "keywords": [
+    "hft",
+    "blockchain",
+    "trading",
+    "matching-engine"
+  ],
+  "author": "HFT Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "typescript": "^5.3.3",
+    "@types/node": "^20.10.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.1"
+  }
+}
